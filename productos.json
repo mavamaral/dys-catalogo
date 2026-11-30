@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-26",
+ "actualizado": "2026-11-30",
  "productos": [
   {
    "id": "s01",
@@ -3220,10 +3220,36 @@
    "precio": 10830,
    "categoria": "Snacks y Suplementos",
    "animal": "Perros",
-   "orden": 320,
+   "orden": 340,
    "etiqueta": "",
    "sinStock": false,
    "foto": "fotos/czlb96h3ybubnva4br4j.jpg?v=76d209d7"
+  },
+  {
+   "id": "xiplx5ua19do1f3wsfwx",
+   "art": "5112",
+   "nombre": "Dogit Snack Bar roll envuelto en pato x2 unidades",
+   "detalle": "",
+   "precio": 3933,
+   "categoria": "Snacks y Suplementos",
+   "animal": "Perros",
+   "orden": 320,
+   "etiqueta": "",
+   "sinStock": false,
+   "foto": "fotos/xiplx5ua19do1f3wsfwx.jpg?v=a4c8fe2b"
+  },
+  {
+   "id": "2n9uuamdwjmxnjv82249",
+   "art": "5113",
+   "nombre": "Dogit Snack Bar donuts envueltas en pato x2 unidades",
+   "detalle": "",
+   "precio": 6927,
+   "categoria": "Snacks y Suplementos",
+   "animal": "Perros",
+   "orden": 330,
+   "etiqueta": "",
+   "sinStock": false,
+   "foto": "fotos/2n9uuamdwjmxnjv82249.jpg?v=ab1fa427"
   }
  ]
 }
